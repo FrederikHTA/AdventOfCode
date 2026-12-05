@@ -4,7 +4,6 @@ import (
 	"cmp"
 	_ "embed"
 	"fmt"
-	"log"
 	"maps"
 	"slices"
 	"strconv"
@@ -16,15 +15,6 @@ var input string
 
 //go:embed testdata.txt
 var testInput string
-
-func main() {
-	result, err := part1(input)
-	if err != nil {
-		log.Fatal(err)
-	}
-
-	fmt.Printf("Result of part 1: %d\n", result)
-}
 
 func part1(input string) (int, error) {
 	const count = 3
