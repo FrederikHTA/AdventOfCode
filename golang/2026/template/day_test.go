@@ -1,6 +1,7 @@
 package main
 
 import (
+	_ "embed"
 	testutil "frederikhta/adventofcode/testutil"
 	"testing"
 )
