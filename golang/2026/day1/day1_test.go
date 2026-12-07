@@ -1,9 +1,13 @@
 package main
 
 import (
+	_ "embed"
 	testutil "frederikhta/adventofcode/testutil"
 	"testing"
 )
+
+//go:embed testdata.txt
+var testInput string
 
 func TestOne(t *testing.T) {
 	testutil.RunPartCases(t, part1, []testutil.PartCase{

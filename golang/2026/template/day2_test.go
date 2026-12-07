@@ -5,6 +5,9 @@ import (
 	"testing"
 )
 
+//go:embed testdata.txt
+var testInput string
+
 func TestOne(t *testing.T) {
 	testutil.RunPartCases(t, part1, []testutil.PartCase{
 		{Name: "example", Give: testInput, Want: 186276},

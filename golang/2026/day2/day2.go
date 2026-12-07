@@ -8,9 +8,6 @@ import (
 //go:embed data.txt
 var input string
 
-//go:embed testdata.txt
-var testInput string
-
 var distanceMap = map[string]int{
 	"r": 0,
 	"o": 1,

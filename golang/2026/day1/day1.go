@@ -13,9 +13,6 @@ import (
 //go:embed data.txt
 var input string
 
-//go:embed testdata.txt
-var testInput string
-
 func part1(input string) (int, error) {
 	const count = 3
 

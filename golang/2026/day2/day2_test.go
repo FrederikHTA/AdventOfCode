@@ -1,9 +1,13 @@
 package main
 
 import (
+	_ "embed"
 	testutil "frederikhta/adventofcode/testutil"
 	"testing"
 )
+
+//go:embed testdata.txt
+var testInput string
 
 func TestOne(t *testing.T) {
 	testutil.RunPartCases(t, part1, []testutil.PartCase{
@@ -21,6 +25,6 @@ func TestTwo(t *testing.T) {
 		{Name: "example", Give: "vrvbvg", Want: 33},
 		{Name: "example", Give: "groovyyoyo", Want: 55},
 		{Name: "example", Give: "testInputroygbvroygbvroygbv", Want: 103},
-		{Name: "puzzle input", Give: input, Want: 0},
+		{Name: "puzzle input", Give: input, Want: 6115},
 	})
 }
